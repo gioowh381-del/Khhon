@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ภีม</title>
+    <!-- โหลด Tailwind CSS สำหรับจัดเลย์เอาต์และตกแต่งสไตล์มินิมอล -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- โหลดฟอนต์ภาษาไทย Sarabun และ Prompt เพื่อความคลาสสิกและอ่านง่าย -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Sarabun', 'sans-serif'],
+                        display: ['Prompt', 'sans-serif'],
+                    },
+                    colors: {
+                        classic: {
+                            bg: '#0a0a0a',       // ดำสนิทแบบคลาสสิก
+                            card: '#121212',     // ดำเทาเข้มสำหรับกล่องเนื้อหา
+                            border: '#262626',   // เส้นขอบบางๆ สีเทาเข้ม
+                            text: '#e5e5e5',     // สีขาวนวล อ่านสบายตา
+                            muted: '#888888',    // สีเทาสำหรับคำอธิบายรอง
+                            accent: '#d4af37',   // สีทองหม่นแบบคลาสสิกสำหรับเน้นเลขข้อ
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-classic-bg text-classic-text font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-neutral-700 selection:text-white">
+
+    <!-- ส่วนหัวเว็บ (Header) -->
+    <header class="w-full max-w-2xl mx-auto pt-14 pb-8 px-6 text-center">
+        <div class="inline-block border-b border-classic-border pb-6 w-full">
+            <h1 class="text-2xl sm:text-3xl md:text-4xl font-display font-medium text-white tracking-wide leading-snug">
+                หลักสูตรการเอาตัวรอดจากน้องนาย
+            </h1>
+            <p class="mt-3 text-sm sm:text-base text-classic-muted font-light">
+                โดย <span class="text-neutral-300 font-normal">ภีม</span>
+            </p>
+        </div>
+    </header>
+
+    <!-- ส่วนเนื้อหาหลัก (Main Content) -->
+    <main class="w-full max-w-2xl mx-auto px-6 py-4 flex-grow flex items-center">
+        <div class="w-full bg-classic-card border border-classic-border rounded-xl p-6 sm:p-10 shadow-2xl">
+            <ul class="space-y-6 sm:space-y-8">
+                
+                <!-- ข้อที่ 1 -->
+                <li class="flex items-baseline space-x-4 border-b border-neutral-800/80 pb-5 last:border-none last:pb-0 transition-colors duration-200 hover:text-white">
+                    <span class="font-display text-lg sm:text-xl font-medium text-classic-accent select-none">
+                        1.
+                    </span>
+                    <span class="text-lg sm:text-xl font-light tracking-wide leading-relaxed">
+                        ถ้าน้องนายโกรธ ให้วิ่งหนี
+                    </span>
+                </li>
+
+                <!-- ข้อที่ 2 -->
+                <li class="flex items-baseline space-x-4 border-b border-neutral-800/80 pb-5 last:border-none last:pb-0 transition-colors duration-200 hover:text-white">
+                    <span class="font-display text-lg sm:text-xl font-medium text-classic-accent select-none">
+                        2.
+                    </span>
+                    <span class="text-lg sm:text-xl font-light tracking-wide leading-relaxed">
+                        ถ้าน้องนายไหนตี ให้วิ่งไล่
+                    </span>
+                </li>
+
+                <!-- ข้อที่ 3 -->
+                <li class="flex items-baseline space-x-4 border-b border-neutral-800/80 pb-5 last:border-none last:pb-0 transition-colors duration-200 hover:text-white">
+                    <span class="font-display text-lg sm:text-xl font-medium text-classic-accent select-none">
+                        3.
+                    </span>
+                    <span class="text-lg sm:text-xl font-light tracking-wide leading-relaxed">
+                        ถ้าน้องนายซิ่ง ให้วิ่งไป
+                    </span>
+                </li>
+
+                <!-- ข้อที่ 4 -->
+                <li class="flex items-baseline space-x-4 border-b border-neutral-800/80 pb-5 last:border-none last:pb-0 transition-colors duration-200 hover:text-white">
+                    <span class="font-display text-lg sm:text-xl font-medium text-classic-accent select-none">
+                        4.
+                    </span>
+                    <span class="text-lg sm:text-xl font-light tracking-wide leading-relaxed">
+                        ถ้าน้องนายไม่ทำอะไร ก็อย่ากวน
+                    </span>
+                </li>
+
+            </ul>
+        </div>
+    </main>
+
+    <!-- ส่วนท้ายเว็บ (Footer) -->
+    <footer class="w-full max-w-2xl mx-auto py-10 px-6 text-center">
+        <div class="border-t border-classic-border pt-6">
+            <p class="text-xs sm:text-sm text-classic-muted font-light italic">
+                "ข้อมูลนี้สรุปตามคิด อาจใช้ไม่ได้จริง"
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
